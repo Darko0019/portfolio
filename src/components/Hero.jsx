@@ -1,4 +1,4 @@
-import photo from "../assets/images/photo.jpg";
+import photo from "../assets/images/photo3.jpg";
 
 const Hero = () => {
   return (
@@ -33,7 +33,7 @@ const Hero = () => {
             src={photo}
             draggable="false"
             onContextMenu={(e) => e.preventDefault()}
-            className="photo read-only rounded-[50%] w-[300px] h-[300px] border-2 border-[var(--primary)] shadow-[#8A1FE2]/50 shadow-[0_0_30px_0] object-cover object-[10%_40%]"
+            className="photo read-only rounded-[50%] w-[300px] h-[300px] border-2 border-[var(--primary)] shadow-[#8A1FE2]/50 shadow-[0_0_30px_0] object-cover object-[25%_0%]"
           />
         </div>
         <span className="instuction">
